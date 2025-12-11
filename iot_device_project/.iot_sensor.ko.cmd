@@ -1,0 +1,1 @@
+savedcmd_/workspaces/CS375_Lab11/iot_device_project/iot_sensor.ko := ld -r -m elf_x86_64 -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T scripts/module.lds -o /workspaces/CS375_Lab11/iot_device_project/iot_sensor.ko /workspaces/CS375_Lab11/iot_device_project/iot_sensor.o /workspaces/CS375_Lab11/iot_device_project/iot_sensor.mod.o

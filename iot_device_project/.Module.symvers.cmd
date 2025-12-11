@@ -1,0 +1,1 @@
+savedcmd_/workspaces/CS375_Lab11/iot_device_project/Module.symvers :=  scripts/mod/modpost -M -m -a      -o /workspaces/CS375_Lab11/iot_device_project/Module.symvers -T /workspaces/CS375_Lab11/iot_device_project/modules.order -i Module.symvers -e 

@@ -1,0 +1,1 @@
+savedcmd_/workspaces/CS375_Lab11/iot_device_project/iot_sensor.mod := printf '%s\n'   iot_sensor.o | awk '!x[$$0]++ { print("/workspaces/CS375_Lab11/iot_device_project/"$$0) }' > /workspaces/CS375_Lab11/iot_device_project/iot_sensor.mod
